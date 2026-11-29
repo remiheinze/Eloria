@@ -176,3 +176,30 @@ body{background:#fff}
 @keyframes guideSpeak{from{transform:translateY(0) scale(1)}to{transform:translateY(-3px) scale(1.012)}}
 @media(max-width:620px){.guide-launcher{right:14px;bottom:14px}.guide-launcher-label{display:none}.guide-stage{right:10px;bottom:10px;width:calc(100vw - 20px);max-height:88vh;overflow:auto;grid-template-columns:1fr;gap:0;padding:28px 22px 22px}.guide-character-wrap{min-height:190px;max-height:220px}.guide-character{max-width:170px;max-height:220px}.guide-dialogue{padding:4px 0 0}.guide-caption{min-height:0;font-size:14px}.guide-progress{margin:16px 0}.guide-next{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.guide-stage,.guide-backdrop,.guide-character{animation:none!important}}
+
+/* Tellus: restrained, editorial product entry */
+.tell​us-launcher{display:none}
+.tellus-launcher{position:fixed;right:26px;bottom:24px;z-index:80;display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border:1px solid #E5D8C1;border-radius:999px;background:#fff;box-shadow:0 8px 28px rgba(75,66,53,.12);color:var(--hazelnut);cursor:pointer;text-align:left;transition:box-shadow .2s,transform .2s}
+.tellus-launcher:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(75,66,53,.16)}
+.tellus-launcher img{object-fit:contain;width:44px;height:46px}
+.tellus-launcher span{display:grid;gap:2px}.tellus-launcher strong{font:600 16px var(--display)}.tellus-launcher small{font:500 10px var(--font);color:#8B7B64}.tellus-launcher>b{font-size:25px;font-weight:400;margin-left:7px;color:#A77B37}
+.tellus-backdrop{position:fixed;inset:0;z-index:89;background:rgba(37,32,24,.22);backdrop-filter:blur(2px)}
+.tellus-panel{position:fixed;z-index:90;right:24px;bottom:88px;width:min(510px,calc(100vw - 32px));padding:30px;border:1px solid #E8DCC7;border-radius:16px;background:#fff;box-shadow:0 24px 70px rgba(57,46,29,.18);animation:tellusIn .24s ease}
+.tellus-panel[hidden],.tellus-backdrop[hidden]{display:none}
+.tellus-close{position:absolute;right:16px;top:14px;border:0;background:transparent;color:#806E55;font-size:25px;cursor:pointer}
+.tellus-panel-brand{display:flex;align-items:center;gap:10px;color:#6F6049;font-size:9px;font-weight:700;letter-spacing:.18em}.tellus-panel-brand img{object-fit:contain}
+.tellus-panel-brand i{color:#C99B3A;font-style:normal}
+.tellus-kicker{margin:24px 0 10px;color:#A17B37;font-size:9px;font-weight:700;letter-spacing:.19em}
+.tellus-panel h2{margin:0 0 10px;color:#514633;font:600 34px/1.08 var(--display);letter-spacing:-.04em}.tellus-panel h2 em{color:#A17B37;font-weight:400}
+.tellus-intro{margin:0 0 20px;color:#7D715F;font-size:13px;line-height:1.7}
+.tellus-search{display:flex;align-items:center;gap:10px;padding:7px 8px 7px 14px;border:1px solid #DED2BD;border-radius:6px;background:#FFFEFB}.tellus-search>span{font-size:22px;color:#A17B37}.tellus-search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#514633;font:13px var(--font)}.tellus-search button{border:0;border-radius:4px;padding:11px 13px;background:#6F6049;color:#fff;font:700 11px var(--font);cursor:pointer}.tellus-search button b{margin-left:8px;color:#FFEFBE}
+.tellus-suggestions{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:17px}.tellus-suggestions>span{width:100%;margin-bottom:2px;color:#A18F76;font-size:8px;font-weight:700;letter-spacing:.18em}.tellus-suggestions button{border:1px solid #E9E0D2;border-radius:999px;padding:7px 10px;background:#fff;color:#776A56;font:11px var(--font);cursor:pointer}.tellus-suggestions button:hover{background:#FFF6DE;border-color:#E5D4A8}
+.tellus-result{margin-top:18px;padding:12px 14px;border-left:2px solid #D5B45D;background:#FFFBF2;color:#85765E;font-size:11px;line-height:1.6}
+.tellus-learn{display:inline-block;margin-top:18px;color:#6F6049;font-size:11px;font-weight:700}.tellus-learn span{margin-left:10px;color:#A17B37}
+.tellus-section{background:#fff;border-top:1px solid #EFE8DD;border-bottom:1px solid #EFE8DD}
+.tellus-heading{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:end;margin-bottom:44px}.tellus-heading h2{max-width:690px;margin:0;color:#514633;font:600 clamp(36px,4.5vw,56px)/1.08 var(--display);letter-spacing:-.045em}.tellus-heading h2 span{color:#A18F76}.tellus-heading>p{max-width:360px;margin:0 0 6px;color:#817462;font-size:14px;line-height:1.8}
+.tellus-pillars{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #E9E0D2}
+.tellus-pillars article{min-height:290px;padding:26px 25px;background:#fff}.tellus-pillars article+article{border-left:1px solid #E9E0D2}.tellus-pillars article:nth-child(2){background:#FFFCF4}.tellus-pillar-index{color:#9C8A70;font-size:9px;font-weight:700;letter-spacing:.14em}.tellus-pillar-icon{display:grid;place-items:center;width:42px;height:42px;margin:24px 0 16px;border-radius:50%;background:#F7EFD9;color:#A17B37;font-size:24px}.tellus-pillars h3{margin:0 0 10px;color:#514633;font:600 25px var(--display)}.tellus-pillars p{margin:0;color:#7B705F;font-size:13px;line-height:1.75}.tellus-pillar-note{display:block;margin-top:20px;color:#A17B37;font-size:9px;font-weight:700;letter-spacing:.06em}
+.tellus-bottom{display:flex;align-items:center;gap:17px;margin-top:28px;padding:19px 22px;background:#FFF9EC}.tellus-bottom img{object-fit:contain;flex:none}.tellus-bottom p{margin:0;color:#817462;font-size:12px;line-height:1.65}.tellus-bottom p strong{color:#594D3B}.tellus-bottom a{margin-left:auto;white-space:nowrap;color:#6F6049;font-size:11px;font-weight:700}.tellus-bottom a span{margin-left:8px;color:#A17B37}
+@keyframes tellusIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.tellus-launcher{right:14px;bottom:14px}.tellus-panel{right:10px;bottom:76px;padding:22px}.tellus-panel h2{font-size:29px}.tellus-heading{grid-template-columns:1fr;gap:18px}.tellus-pillars{grid-template-columns:1fr}.tellus-pillars article{min-height:0;padding:23px}.tellus-pillars article+article{border-left:0;border-top:1px solid #E9E0D2}.tellus-bottom{align-items:flex-start;flex-wrap:wrap}.tellus-bottom a{margin-left:78px}}
