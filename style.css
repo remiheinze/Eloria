@@ -11,3 +11,69 @@
 @media(max-width:800px){.container{width:min(100% - 38px,650px)}.main-nav{gap:18px}.header-secondary-brand{display:none}.intro-layout{gap:32px}.apps-top{grid-template-columns:1fr;gap:25px}.apps-heading{align-items:start}.app-card{padding:22px}.contact-inner{gap:35px}}
 @media(max-width:620px){.site-header{height:70px}.menu-toggle{display:flex;flex-direction:column;gap:6px;border:0;background:transparent;padding:10px;order:3}.menu-toggle span{display:block;width:23px;height:2px;background:var(--navy)}.main-nav{display:none;position:absolute;left:0;right:0;top:69px;background:#fff;padding:22px 24px 26px;box-shadow:0 15px 25px rgba(15,27,45,.1);align-items:stretch;flex-direction:column;gap:20px}.main-nav.open{display:flex}.nav-cta{text-align:center}.hero{min-height:610px}.hero-content{padding-top:48px}.hero h1{font-size:clamp(45px,13vw,66px)}.hero-lead{font-size:15px;max-width:380px}.hero-actions{align-items:flex-start;flex-direction:column;gap:22px}.hero-foot{margin-top:75px;font-size:8px;gap:15px}.orb-one{width:370px;height:370px;right:-38%;top:23%}.orb-two{width:170px;height:170px;right:-4%;top:38%}.section{padding:78px 0}.intro-layout{grid-template-columns:1fr;gap:30px}.intro-visual{height:255px}.intro h2,.section-heading h2{font-size:38px}.expertise-callout{padding:22px;gap:14px;flex-wrap:wrap}.expertise-callout h3{font-size:21px}.callout-link{margin-left:66px}.section-heading{align-items:start;flex-direction:column;gap:25px}.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:0;padding:25px}.line-icon{margin:15px 0 10px}.apps-heading{flex-direction:column;gap:18px}.app-grid{grid-template-columns:1fr}.app-card{min-height:255px}.contact-inner{grid-template-columns:1fr;gap:30px}.contact-visual{min-height:210px}.contact h2{font-size:56px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-inner>span{text-align:left}.site-footer{padding:23px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+/* Harmonisation complète avec la charte Terre Nova */
+:root{
+  --navy:#6F6049;
+  --navy2:#5B4F3C;
+  --ink:#4A4033;
+  --muted:#8A7B67;
+  --paper:#FFF9EC;
+  --blue:#FFEFBE;
+  --line:#E8DFD1;
+}
+.site-header,.expertise,.site-footer{background:#FFF9EC;border-color:#E8DFD1}
+.brand-dot,.visual-core span,.contact-visual-mark span,.under-link span{color:#E9A982}
+.main-nav{color:#6F6049}
+.main-nav a:not(.nav-cta):hover{color:#A77D5D}
+.header-secondary-brand{color:#6F6049;border-color:#E8DFD1}
+.header-secondary-brand span{color:#A88B6B}
+.nav-cta{background:#6F6049;color:#FFF9EC}
+.nav-cta span{color:#FFEFBE}
+.hero{background:#6F6049}
+.hero-lead{color:#F3EBDD}
+.hero-foot{color:#DCE3D0}
+.text-link{color:#FFF9EC}
+.text-link span,.button-light span{color:#A77D5D}
+.button-light{background:#FFF9EC;color:#6F6049}
+.intro-visual:before,.intro-visual:after,.visual-orbit{border-color:rgba(111,96,73,.28)}
+.visual-core{background:#6F6049;color:#FFF9EC}
+.visual-caption{color:#6F6049}
+.overline{color:#9A795B}
+.muted{color:#A99A84}
+.body-large{color:#756A59}
+.under-link{border-color:#D8C7AE}
+.expertise-callout{background:linear-gradient(110deg,#FFEFBE,#F8D9C8 58%,#DCE3D0);color:#4A4033;border-color:#E8DFD1}
+.callout-mark{color:#6F6049;box-shadow:0 5px 18px rgba(111,96,73,.08)}
+.expertise-callout p:not(.overline){color:#756A59}
+.callout-link{color:#6F6049}
+.section-kicker{color:#8A7B67}
+.expertise-blue{background:#FFF9EC;border-color:#E8DFD1}
+.expertise-violet{background:#F8D9C8;border-color:#E9C6A5}
+.card-index,.expertise-card p{color:#756A59}
+.line-icon{color:#9A795B}
+.expertise-card h3{color:#4A4033}
+.apps{background:#5B4F3C}
+.light-kicker{color:#DCE3D0}
+.light-overline,.apps-heading h2 span{color:#FFEFBE}
+.apps-heading>p{color:#F3EBDD}
+.app-territoire{background:#6F6049;border-color:#8A795D}
+.app-distribution{background:#806B52;border-color:#A88C70}
+.app-rpg{background:#66705A;border-color:#89947A}
+.app-number,.app-status{color:#FFF9EC}
+.app-icon{border-color:rgba(255,249,236,.4);color:#FFEFBE}
+.app-card p{color:#F3EBDD}
+.app-status i{background:#E9C6A5}
+.app-button{color:#FFF9EC;border-color:rgba(255,249,236,.25)}
+.apps-disclaimer{color:#D6C9B5}
+.contact-visual{background:#F8D9C8;border-color:#E9C6A5}
+.contact-visual:after{border-color:#D8B89E;box-shadow:0 0 0 35px rgba(111,96,73,.06),0 0 0 70px rgba(111,96,73,.04)}
+.contact-visual-mark{color:#6F6049}
+.contact-visual p{color:#6F6049}
+.contact-content>p:not(.overline){color:#756A59}
+.button-dark{background:#6F6049;color:#FFF9EC}
+.button-dark span{color:#FFEFBE}
+.contact-content small{color:#9A8A75}
+.footer-inner p,.footer-inner>span{color:#8A7B67}
+.menu-toggle span{background:#6F6049}
